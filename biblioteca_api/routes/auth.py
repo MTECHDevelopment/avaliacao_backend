@@ -1,3 +1,4 @@
+#Mateus Gomes de Moraes Jaensch de Lima
 import sqlite3
 from flask import Blueprint, request, jsonify
 from werkzeug.security import generate_password_hash, check_password_hash
