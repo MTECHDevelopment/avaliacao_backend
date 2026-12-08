@@ -31,7 +31,7 @@ def criar_tabelas():
             CREATE TABLE IF NOT EXISTS livros (
                 id INTEGER PRIMARY KEY AUTOINCREMENT,
                 titulo TEXT NOT NULL UNIQUE,
-                ano INTEGER NOT NULL,
+                ano INTEGER,
                 autor_id INTEGER NOT NULL,
                 FOREIGN KEY (autor_id) REFERENCES autores(id)
             )
